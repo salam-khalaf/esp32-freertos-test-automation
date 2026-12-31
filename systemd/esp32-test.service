@@ -1,0 +1,9 @@
+[Unit]
+Description=ESP32 FreeRTOS telemetry interruption test
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/esp32-freertos-test-automation
+EnvironmentFile=%h/.config/esp32-test/bench.env
+ExecStart=/bin/bash %h/esp32-freertos-test-automation/scripts/run_tests.sh --port ${ESP32_PORT} --case dropout --timeout 12s
+TimeoutStartSec=20s

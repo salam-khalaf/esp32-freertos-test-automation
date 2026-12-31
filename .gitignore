@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+runs/
+firmware/build/
+firmware/sdkconfig
+firmware/sdkconfig.old
